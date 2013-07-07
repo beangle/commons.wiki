@@ -2,7 +2,7 @@ Beangle-commons-core
 1  集合操作和辅助类
 -----
 1. 数据分页
-***
+
 如何让一个在集合呈现一种分页的效果呢——需要对集合进行包装。在一些缓存数据和数据后端无法提供分页的基础上，可以采用基于列表的内存分页方式。
 ```scala
 val users= new ListBuffer[User]
@@ -16,7 +16,7 @@ while(page.hasNext){
 ```
 
 2. 数据转换和筛选
-***
+
 有时需要将一个集合的对象转换成另一种对象(Transform)，例如将包含有用户名的列表，转换成用户对象,以下列举两个例子。
 ```scala
 val userNames=List("admin","jack","john")
